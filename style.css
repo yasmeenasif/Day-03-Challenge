@@ -9,7 +9,7 @@ body{
 .container{
     position:relative;
     background-color: lightblue;
-        width:1000px;
+ width:1000px;
     height:800px;
     border:2px solid lightblue;
     }
@@ -17,7 +17,7 @@ body{
     background-color: darkblue;
     width:300px;
     height:400px; 
-    color: lightgrey;
+    color:beige;
     position:absolute;
     top:170px;
     left:100px;
@@ -26,21 +26,24 @@ body{
 .main{
     justify-content: center;
     align-items: center;
-    margin-top: 75px;
+    margin-top: 25px;
 }
 .main h1{
     display:flex;
-    justify-content: center;
-    align-items: center;
+    justify-content: left;
+    align-items: left;
     color:white;
-    font:bolder;
+    font:normal;
+    margin-left: 30px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 .images{
     display:flex;
-    justify-content: center;
-    align-items: center;
+    justify-content: left;
+    align-items: left;
     column-gap: 20px;
-    margin-top: 30px;
+    margin-top: 50px;
+    margin-left: 50px;
     } 
 .touch{
     background-color: ghostwhite;
@@ -53,6 +56,7 @@ body{
     margin-left:300px;
     Margin-top:100px;
     z-index:1;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 .content{
     margin-left:200px;
@@ -72,13 +76,15 @@ p{
     margin-top: 25px;
 }
 button{
-    border-radius: 10px;
+    border-radius: 25px;
     width:120px;
     height:40px;
     background-color: lightblue;
     display:flex;
      justify-content: center;
     align-items:center;
+    border:lightblue;
+    color:white;
 }
 input{
     background-color: ivory;
